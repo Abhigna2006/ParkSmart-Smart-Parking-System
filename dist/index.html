@@ -1,0 +1,10 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>ParkSmart • Hyderabad</title><link rel=stylesheet href=style.css>
+<header><strong><i>P</i> ParkSmart</strong><nav><button onclick="view(0)">Find parking</button><button onclick="view(1)">My passes</button><button onclick="view(2)">Insights</button></nav><small>● &nbsp; Demo garage</small></header>
+<main><section id=find>
+<div class=row><div><label>HYDERABAD &nbsp; / &nbsp; GARAGE 01</label><h1>HITEC City Central</h1></div><button class=dark onclick="best()">✧ &nbsp; Find best spot</button></div>
+<div class=filters><label>Arrival<input type=datetime-local id=start></label><label>Duration<select id=hours></select></label><label>Space type<select id=kind><option>Any</option><option>Standard</option><option>EV charging</option><option>Accessible</option></select></label><label>Sort recommendation by<select id=sortBy><option>Closest to lift</option><option>Lowest price</option></select></label></div>
+<div class=layout><article><div class=row><h2>Parking map</h2><div id=levels></div></div>
+<div class=legend><span>□ Available</span><span>▰ Occupied</span><span style="color:#097653">■ Selected</span><span>⚡ EV</span><span>♿ Accessible</span></div><div id=map></div><div id=summary></div></article>
+<article id=details></article></div></section><section id=other hidden></section>
+<p>Simulation only · Sample occupancy and payments · Saved on this browser</p></main>
+<dialog id=checkout></dialog><script src=app.js></script></html>
